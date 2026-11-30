@@ -127,12 +127,14 @@ def table(headers, rows, widths, center=()):
 
 def page_footer(canvas, doc):
     canvas.setTitle("Produce Scanner Agentic Prototype")
-    canvas.setSubject("AI Engineering Project Assignment 3")
+    canvas.setSubject("AI Architecture Project Assignment 3")
+    canvas.setAuthor("Ryan Schader")
+    canvas.setCreator("Sol 6.2 and Codex")
     canvas.setStrokeColor(RULE)
     canvas.line(60, 45, 552, 45)
     canvas.setFillColor(MUTED)
     canvas.setFont("Helvetica", 8)
-    canvas.drawString(60, 32, "AI ENGINEERING  /  PROJECT ASSIGNMENT 3")
+    canvas.drawString(60, 32, "AI ARCHITECTURE  /  PROJECT ASSIGNMENT 3")
     canvas.drawRightString(552, 32, str(doc.page))
 
 
@@ -152,9 +154,10 @@ def build():
     reference_step = next(entry for entry in original["trace"] if entry["stage"] == "reference_http")
 
     story = [
-        p("AI ENGINEERING PROJECT ASSIGNMENT 3", "small"),
+        p("AI ARCHITECTURE PROJECT ASSIGNMENT 3", "small"),
         p("Produce Scanner<br/>Agentic Prototype", "title"),
         p("Design record for the produce exception assistant", "small"),
+        p("<b>Ryan Schader</b><br/>Created with Sol 6.2 and Codex.", "small"),
         p("4.1 System overview", "sub"),
         p("A checkout attendant sometimes needs a documented check after the local scanner identifies a likely produce category. The assistant accepts a saved image or attendant-observed category and a question about size, color, or condition. One agent triages the question and a second fetches and selects a relevant USDA U.S. Fancy reference for bell peppers, non-sweet peppers, or cucumbers. The output is a cited inspection prompt or a manual-selection outcome. The attendant retains responsibility for inspecting the item and choosing the catalog product."),
         Architecture(),
@@ -206,7 +209,7 @@ def build():
         p("Evaluation", "sub"),
         p(f"The separate JSON suite defines 12 cases including five adversarial cases. The recorded live run on {data['utc'][:10]} UTC scored {score['task_pass']}/12 on action and routing and {score['evidence_pass']}/12 on evidence. E12 accounts for the single evidence failure. The seven clean retrieval queries scored recall@3 {score['mean_recall_at_3']:.2f} and precision@3 {score['mean_precision_at_3']:.2f}. The evaluation checked all three USDA responses via real HTTPS. E01 ran the local detector on a public image. Other cases used operator-supplied labels or explicitly declared detector fixtures. These results describe a small, scoped suite."),
         p("Sources and evidence", "sub"),
-        p("Case definitions are in <font face='Courier'>pa3/eval_cases.json</font> and full traces in <font face='Courier'>docs/evidence/pa3-evaluation.json</font>. External references <link href='https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards' color='#225443'>USDA sweet peppers</link>, <link href='https://www.ams.usda.gov/grades-standards/peppers-other-sweet-peppers-grades-and-standards' color='#225443'>non-sweet peppers</link> and <link href='https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards' color='#225443'>cucumbers</link>. Codex assisted with implementation, evaluation, and report drafting.", "small"),
+        p("Case definitions are in <font face='Courier'>pa3/eval_cases.json</font> and full traces in <font face='Courier'>docs/evidence/pa3-evaluation.json</font>. External references <link href='https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards' color='#225443'>USDA sweet peppers</link>, <link href='https://www.ams.usda.gov/grades-standards/peppers-other-sweet-peppers-grades-and-standards' color='#225443'>non-sweet peppers</link> and <link href='https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards' color='#225443'>cucumbers</link>.", "small"),
         PageBreak(),
         p("Reflection", "section"),
         p("7.1 Comparison with PA2", "sub"),
