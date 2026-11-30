@@ -21,6 +21,14 @@ test_multiple_items_cannot_be_automatically_confirmed (test_live.LiveTests.test_
 test_reconnect_click_waits_for_previous_camera_in_background (test_live.LiveTests.test_reconnect_click_waits_for_previous_camera_in_background) ... ok
 test_single_image_failure_injection_recovers_without_a_new_frame (test_live.LiveTests.test_single_image_failure_injection_recovers_without_a_new_frame) ... ok
 test_unrelated_sku_cannot_be_automatically_confirmed (test_live.LiveTests.test_unrelated_sku_cannot_be_automatically_confirmed) ... ok
+test_alias_translation_preserves_raw_label_map_validation (test_model_upgrade.ModelUpgradeTests.test_alias_translation_preserves_raw_label_map_validation) ... ok
+test_close_label_disagreement_requires_manual_review (test_model_upgrade.ModelUpgradeTests.test_close_label_disagreement_requires_manual_review) ... ok
+test_duplicate_models_do_not_turn_one_item_into_two (test_model_upgrade.ModelUpgradeTests.test_duplicate_models_do_not_turn_one_item_into_two) ... ok
+test_invalid_bundle_cannot_load_arbitrary_or_missing_weights (test_model_upgrade.ModelUpgradeTests.test_invalid_bundle_cannot_load_arbitrary_or_missing_weights) ... ok
+test_new_product_confirmation_uses_current_weight (test_model_upgrade.ModelUpgradeTests.test_new_product_confirmation_uses_current_weight) ... ok
+test_separate_items_still_block_automatic_selection (test_model_upgrade.ModelUpgradeTests.test_separate_items_still_block_automatic_selection) ... ok
+test_strong_match_suppresses_weak_duplicate_label (test_model_upgrade.ModelUpgradeTests.test_strong_match_suppresses_weak_duplicate_label) ... ok
+test_training_labels_map_to_the_checkout_catalog (test_model_upgrade.ModelUpgradeTests.test_training_labels_map_to_the_checkout_catalog) ... ok
 test_confirm_manual_selection_change_and_stop_are_clickable (test_ui.UiTests.test_confirm_manual_selection_change_and_stop_are_clickable) ... ok
 test_frame_changes_do_not_move_buttons_during_mouse_clicks (test_ui.UiTests.test_frame_changes_do_not_move_buttons_during_mouse_clicks) ... ok
 test_long_error_text_does_not_shift_controls (test_ui.UiTests.test_long_error_text_does_not_shift_controls) ... ok
@@ -30,6 +38,6 @@ test_theme_overrides_dark_system_palette_for_popups_and_dialogs (test_ui.UiTests
 test_weight_edits_do_not_interrupt_live_recognition (test_ui.UiTests.test_weight_edits_do_not_interrupt_live_recognition) ... ok
 
 ----------------------------------------------------------------------
-Ran 30 tests in 0.933s
+Ran 38 tests in 1.044s
 
 OK

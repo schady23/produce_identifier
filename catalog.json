@@ -65,6 +65,426 @@
       "name": "Broccoli",
       "price_per_kg": "3.00",
       "active": true
+    },
+    {
+      "sku": "DEMO_APRICOT",
+      "label": "apricot",
+      "name": "Apricot",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_ARTICHOKE",
+      "label": "artichoke",
+      "name": "Artichoke",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_ASPARAGUS",
+      "label": "asparagus",
+      "name": "Asparagus",
+      "price_per_kg": "6.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_AVOCADO",
+      "label": "avocado",
+      "name": "Avocado",
+      "price_per_kg": "5.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BEET",
+      "label": "beet",
+      "name": "Beet",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BLACKBERRY",
+      "label": "blackberry",
+      "name": "Blackberry",
+      "price_per_kg": "12.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BLUEBERRY",
+      "label": "blueberry",
+      "name": "Blueberry",
+      "price_per_kg": "12.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BOK_CHOY",
+      "label": "bok choy",
+      "name": "Bok choy",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BRUSSELS_SPROUTS",
+      "label": "brussels sprouts",
+      "name": "Brussels sprouts",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CABBAGE",
+      "label": "cabbage",
+      "name": "Cabbage",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CANTALOUPE",
+      "label": "cantaloupe",
+      "name": "Cantaloupe",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CAULIFLOWER",
+      "label": "cauliflower",
+      "name": "Cauliflower",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CELERY",
+      "label": "celery",
+      "name": "Celery",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CHERRY",
+      "label": "cherry",
+      "name": "Cherry",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CHILI_PEPPER",
+      "label": "chili pepper",
+      "name": "Chili pepper",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_COCONUT",
+      "label": "coconut",
+      "name": "Coconut",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_CORN",
+      "label": "corn",
+      "name": "Corn",
+      "price_per_kg": "2.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_DRAGON_FRUIT",
+      "label": "dragon fruit",
+      "name": "Dragon fruit",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_EGGPLANT",
+      "label": "eggplant",
+      "name": "Eggplant",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_FIG",
+      "label": "fig",
+      "name": "Fig",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GARLIC",
+      "label": "garlic",
+      "name": "Garlic",
+      "price_per_kg": "6.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GINGER",
+      "label": "ginger",
+      "name": "Ginger",
+      "price_per_kg": "7.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GRAPE",
+      "label": "grape",
+      "name": "Grape",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GRAPEFRUIT",
+      "label": "grapefruit",
+      "name": "Grapefruit",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GREEN_BEAN",
+      "label": "green bean",
+      "name": "Green bean",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GREEN_ONION",
+      "label": "green onion",
+      "name": "Green onion",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_GUAVA",
+      "label": "guava",
+      "name": "Guava",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_KALE",
+      "label": "kale",
+      "name": "Kale",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_KIWI_FRUIT",
+      "label": "kiwi fruit",
+      "name": "Kiwi fruit",
+      "price_per_kg": "5.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_LEEK",
+      "label": "leek",
+      "name": "Leek",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_LEMON",
+      "label": "lemon",
+      "name": "Lemon",
+      "price_per_kg": "3.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_LETTUCE",
+      "label": "lettuce",
+      "name": "Lettuce",
+      "price_per_kg": "2.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_LIME",
+      "label": "lime",
+      "name": "Lime",
+      "price_per_kg": "4.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_MANGO",
+      "label": "mango",
+      "name": "Mango",
+      "price_per_kg": "4.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_MUSHROOM",
+      "label": "mushroom",
+      "name": "Mushroom",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_NECTARINE",
+      "label": "nectarine",
+      "name": "Nectarine",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_OKRA",
+      "label": "okra",
+      "name": "Okra",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_ONION",
+      "label": "onion",
+      "name": "Onion",
+      "price_per_kg": "1.80",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PAPAYA",
+      "label": "papaya",
+      "name": "Papaya",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PASSION_FRUIT",
+      "label": "passion fruit",
+      "name": "Passion fruit",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PEACH",
+      "label": "peach",
+      "name": "Peach",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PEAR",
+      "label": "pear",
+      "name": "Pear",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PEA",
+      "label": "pea",
+      "name": "Pea",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PERSIMMON",
+      "label": "persimmon",
+      "name": "Persimmon",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PINEAPPLE",
+      "label": "pineapple",
+      "name": "Pineapple",
+      "price_per_kg": "2.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PLUM",
+      "label": "plum",
+      "name": "Plum",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_POMEGRANATE",
+      "label": "pomegranate",
+      "name": "Pomegranate",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_PUMPKIN",
+      "label": "pumpkin",
+      "name": "Pumpkin",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_RADISH",
+      "label": "radish",
+      "name": "Radish",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_RASPBERRY",
+      "label": "raspberry",
+      "name": "Raspberry",
+      "price_per_kg": "14.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_SPINACH",
+      "label": "spinach",
+      "name": "Spinach",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_SQUASH",
+      "label": "squash",
+      "name": "Squash",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_STRAWBERRY",
+      "label": "strawberry",
+      "name": "Strawberry",
+      "price_per_kg": "8.00",
+      "active": true
+    },
+    {
+      "sku": "DEMO_SWEET_POTATO",
+      "label": "sweet potato",
+      "name": "Sweet potato",
+      "price_per_kg": "2.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_TURNIP",
+      "label": "turnip",
+      "name": "Turnip",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_WATERMELON",
+      "label": "watermelon",
+      "name": "Watermelon",
+      "price_per_kg": "1.20",
+      "active": true
+    },
+    {
+      "sku": "DEMO_ZUCCHINI",
+      "label": "zucchini",
+      "name": "Zucchini",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BITTER_MELON",
+      "label": "bitter melon",
+      "name": "Bitter melon",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_BOTTLE_GOURD",
+      "label": "bottle gourd",
+      "name": "Bottle gourd",
+      "price_per_kg": "3.50",
+      "active": true
+    },
+    {
+      "sku": "DEMO_MELON",
+      "label": "melon",
+      "name": "Melon",
+      "price_per_kg": "3.50",
+      "active": true
     }
   ]
 }

@@ -1,6 +1,5 @@
 """Single-scan Windows webcam prototype. Run python prototype.py --help."""
 import argparse
-import hashlib
 import json
 import sys
 import time
@@ -10,9 +9,39 @@ import numpy as np
 from pipeline_core import (ContractError, INPUT_VERSION, REP_VERSION, PRODUCE, require,
     validate_frame, validate_representation, weight_kg, label_hash,
     validate_detections, validate_catalog, decide)
+from produce_taxonomy import canonical_label
+from model_assets import ASSETS, sha256
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_MODEL = ROOT / "models/yolo11n.pt"
+DEFAULT_MODEL = ROOT / "models/produce-edge.json"
+
+
+def merge_model_rows(rows, overlap=0.55, disagreement_margin=0.15):
+    """Merge duplicate boxes across nano models, retaining close disagreements.
+
+    Different labels with similar scores stay visible so checkout policy asks for
+    manual selection. Spatially separate objects always remain separate.
+    """
+    if not len(rows):
+        return np.empty((0, 6), dtype=np.float32)
+    rows = np.asarray(rows, dtype=np.float32).reshape(-1, 6)
+    order = np.argsort(-rows[:, 4], kind="stable")
+    kept = []
+    for index in order:
+        row = rows[index]
+        duplicate = False
+        for previous in kept:
+            left_top = np.maximum(row[:2], previous[:2])
+            right_bottom = np.minimum(row[2:4], previous[2:4])
+            intersection = float(np.prod(np.maximum(right_bottom - left_top, 0)))
+            union = float(np.prod(row[2:4] - row[:2]) + np.prod(previous[2:4] - previous[:2])) - intersection
+            if union > 0 and intersection / union >= overlap:
+                if row[5] == previous[5] or previous[4] - row[4] >= disagreement_margin:
+                    duplicate = True
+                    break
+        if not duplicate:
+            kept.append(row)
+    return np.asarray(kept[:300], dtype=np.float32).reshape(-1, 6)
 
 def letterbox_rgb(frame, size):
     import cv2
@@ -29,6 +58,10 @@ def letterbox_rgb(frame, size):
 
 class YoloDetector:
     def __init__(self, weights, device):
+        self.detectors = None
+        if Path(weights).suffix.lower() == ".json":
+            self._load_bundle(Path(weights), device)
+            return
         import os
         (ROOT / ".runtime/ultralytics").mkdir(parents=True, exist_ok=True)
         (ROOT / ".runtime/matplotlib").mkdir(parents=True, exist_ok=True)
@@ -39,25 +72,86 @@ class YoloDetector:
         torch.set_num_threads(min(4, os.cpu_count() or 1))
         from ultralytics import YOLO
         start = time.perf_counter()
-        self.model = YOLO(weights)
+        checkpoint = Path(weights)
+        require(checkpoint.is_file(), "model->startup",
+                f"Model not installed: {checkpoint}. Run python install_runtime.py first.")
+        digest = sha256(checkpoint)
+        if checkpoint.name in ASSETS:
+            require(digest == ASSETS[checkpoint.name][1], "model->startup",
+                    "Checkpoint checksum mismatch: " + checkpoint.name)
+        self.model = YOLO(str(checkpoint))
         require(self.model.task == "detect", "model->startup", "use a detection checkpoint")
         self.names = dict(self.model.names)
+        self.produce_class_ids = [index for index, name in self.names.items()
+                                  if canonical_label(name) in PRODUCE]
         self.map_hash = label_hash(self.names)
         checkpoint = Path(getattr(self.model, "ckpt_path", None) or weights)
         self.manifest = {"weights": str(checkpoint), "label_map_sha256": self.map_hash,
                          "representation_version": REP_VERSION, "device": device,
                          "load_ms": (time.perf_counter() - start) * 1000}
         if checkpoint.is_file():
-            self.manifest["weights_sha256"] = hashlib.sha256(checkpoint.read_bytes()).hexdigest()
-        require(bool(PRODUCE.intersection(n.lower() for n in self.names.values())),
+            self.manifest["weights_sha256"] = digest
+        supported = sorted(PRODUCE.intersection(canonical_label(n) for n in self.names.values()))
+        self.manifest.update(produce_labels=supported, produce_class_count=len(supported),
+                             parameters=sum(p.numel() for p in self.model.model.parameters()),
+                             weights_bytes=checkpoint.stat().st_size)
+        require(bool(supported),
                 "model->startup", "checkpoint has no recognized produce labels")
         self.device = device
 
+    def _load_bundle(self, path, device):
+        start = time.perf_counter()
+        require(path.is_file(), "model->startup", "Missing produce model bundle: " + str(path))
+        spec = json.loads(path.read_text(encoding="utf-8"))
+        require(isinstance(spec, dict) and spec.get("version") == "produce-model-bundle-v1",
+                "model->startup", "Unsupported produce model bundle")
+        checkpoints = spec.get("checkpoints")
+        require(isinstance(checkpoints, list) and 1 <= len(checkpoints) <= 2,
+                "model->startup", "Expected one or two nano checkpoints")
+        self.detectors = []
+        for item in checkpoints:
+            name = item.get("file") if isinstance(item, dict) else None
+            require(isinstance(name, str) and Path(name).name == name and name in ASSETS,
+                    "model->startup", "Bundle must use a pinned checkpoint filename")
+            checkpoint = path.parent / name
+            require(checkpoint.is_file(), "model->startup",
+                    f"Missing {name}. Run python install_runtime.py first.")
+            require(item.get("sha256") == ASSETS[name][1] == sha256(checkpoint),
+                    "model->startup", "Bundle checkpoint checksum mismatch: " + name)
+            self.detectors.append(YoloDetector(checkpoint, device))
+        labels = sorted({canonical_label(name) for detector in self.detectors
+                         for name in detector.names.values() if canonical_label(name) in PRODUCE})
+        self.names = dict(enumerate(labels))
+        self.class_ids = {name: index for index, name in self.names.items()}
+        self.map_hash = label_hash(self.names)
+        self.device = device
+        self.manifest = {
+            "weights": str(path), "weights_sha256": sha256(path),
+            "label_map_sha256": self.map_hash, "representation_version": REP_VERSION,
+            "device": device, "load_ms": (time.perf_counter() - start) * 1000,
+            "produce_labels": labels, "produce_class_count": len(labels),
+            "weights_bytes": sum(d.manifest["weights_bytes"] for d in self.detectors),
+            "parameters": sum(d.manifest["parameters"] for d in self.detectors),
+            "checkpoints": [d.manifest for d in self.detectors],
+            "merge": {"iou": 0.55, "disagreement_margin": 0.15},
+        }
+
     def infer(self, tensor, size):
+        if self.detectors is not None:
+            rows = []
+            for detector in self.detectors:
+                detections = validate_detections(detector.infer(tensor, size), detector.names,
+                                                 detector.map_hash, size)
+                for detection in detections:
+                    if detection["label"] in self.class_ids:
+                        rows.append(detection["box_model_px"] +
+                                    [detection["score"], self.class_ids[detection["label"]]])
+            return merge_model_rows(rows)
         import torch
         # Tensor input is already RGB NCHW float32 [0,1]; no second normalization.
         results = self.model.predict(source=torch.from_numpy(tensor), imgsz=size,
-            device=self.device, conf=0.25, iou=0.45, max_det=300, verbose=False)
+            device=self.device, conf=0.25, iou=0.45, max_det=300, verbose=False,
+            classes=self.produce_class_ids, agnostic_nms=True)
         require(len(results) == 1 and results[0].boxes is not None,
                 "inference->postprocessing", "missing detection result")
         require(label_hash(dict(results[0].names)) == self.map_hash,

@@ -239,7 +239,8 @@ class LiveEngine:
         try:
             self.detector = self.detector_factory(str(self.model_path), self.device)
             with self.lock:
-                self.status = "Model ready"
+                count = self.detector.manifest.get("produce_class_count")
+                self.status = f"Model ready: {count} produce categories" if count else "Model ready"
             self.ready.set()
         except Exception as exc:
             self._error(exc, {"scan_id": str(uuid.uuid4()), "timestamp_unix_s": time.time(),

@@ -3,15 +3,12 @@ from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 import hashlib
 import json
 import numpy as np
+from produce_taxonomy import PRODUCE_LABELS, canonical_label
 
 INPUT_VERSION = "scan-v1"
 REP_VERSION = "rgb-nchw-01-v1"
 OUTPUT_VERSION = "checkout-v1"
-PRODUCE = {"apple", "artichoke", "banana", "bell pepper", "broccoli", "cabbage",
-           "cantaloupe", "carrot", "coconut", "common fig", "cucumber", "garden asparagus",
-           "grape", "grapefruit", "lemon", "mango", "mushroom", "orange", "peach", "pear",
-           "pineapple", "pomegranate", "potato", "pumpkin", "radish", "squash (plant)",
-           "strawberry", "tomato", "watermelon", "zucchini"}
+PRODUCE = frozenset(PRODUCE_LABELS)
 
 class ContractError(ValueError):
     def __init__(self, boundary, message):
@@ -68,7 +65,7 @@ def validate_detections(rows, names, expected_hash, size):
                 boundary, "invalid confidence or class ID")
         require(0 <= x1 < x2 <= size and 0 <= y1 < y2 <= size,
                 boundary, "invalid box coordinates (model pixels)")
-        detections.append({"label": names[int(class_id)].lower(), "score": float(score),
+        detections.append({"label": canonical_label(names[int(class_id)]), "score": float(score),
                            "box_model_px": [float(x1), float(y1), float(x2), float(y2)]})
     return detections
 
@@ -84,7 +81,7 @@ def validate_catalog(catalog):
                 and 1 <= len(item["sku"]) <= 40 and item["sku"] not in ids,
                 boundary, "missing or duplicate SKU")
         ids.add(item["sku"])
-        require(isinstance(item.get("label"), str) and item["label"] in PRODUCE
+        require(isinstance(item.get("label"), str) and canonical_label(item["label"]) in PRODUCE
                 and isinstance(item.get("name"), str) and 1 <= len(item["name"]) <= 80
                 and type(item.get("active")) is bool, boundary, "invalid catalog item")
         try:
@@ -97,7 +94,8 @@ def validate_catalog(catalog):
 def decide(detections, mass, catalog, threshold=0.60):
     validate_catalog(catalog)
     # Low-confidence produce still prevents pricing a weight containing multiple objects.
-    visible = [d for d in detections if d["label"] in PRODUCE and d["score"] >= 0.25]
+    visible = [dict(d, label=canonical_label(d["label"])) for d in detections
+               if canonical_label(d["label"]) in PRODUCE and d["score"] >= 0.25]
     base = {"version": OUTPUT_VERSION, "weight_kg": None if mass is None else str(mass), "currency": "USD",
             "catalog_version": catalog["version"], "confirmed": False,
             "candidates": [], "status": "manual_selection", "reason": "no_supported_produce"}
@@ -106,14 +104,15 @@ def decide(detections, mass, catalog, threshold=0.60):
             base["reason"] = "multiple_produce_detections"
         return base
     detection = visible[0]
-    items = [i for i in catalog["items"] if i["active"] and i["label"] == detection["label"]]
+    items = [i for i in catalog["items"] if i["active"]
+             and canonical_label(i["label"]) == detection["label"]]
     if not items:
         base["reason"] = "not_in_active_catalog"
         return base
     for item in items:
         total = None if mass is None else (mass * Decimal(str(item["price_per_kg"]))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
         base["candidates"].append({"sku": item["sku"], "name": item["name"],
-                                   "label": item["label"], "score": detection["score"],
+                                   "label": canonical_label(item["label"]), "score": detection["score"],
                                    "estimated_total_usd": None if total is None else str(total)})
     if detection["score"] < threshold:
         base["reason"] = "low_confidence"

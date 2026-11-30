@@ -6,6 +6,7 @@ logs/
 *.pt
 *.onnx
 runs/
+!eval/produce/runs/
 data/
 tmp/
 .runtime/
@@ -22,3 +23,4 @@ Ultralytics/
 # Local assignment source documents
 /project_part2_req.txt
 /ai_arch_proj_desc.pdf
+/PA3-Agentic-Prototype.docx

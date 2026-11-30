@@ -1,0 +1,14 @@
+{
+  "version": "produce-model-bundle-v1",
+  "description": "Produce-trained YOLOv8 nano with the original YOLO11 nano companion; CPU inference, no text encoder.",
+  "checkpoints": [
+    {
+      "file": "yolov8n-fruit-veg.pt",
+      "sha256": "bc65c27a3a814433c8f1ca0ed1c0a1a9531c3137d3ab07ab1934455c18c3b55a"
+    },
+    {
+      "file": "yolo11n.pt",
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+    }
+  ]
+}

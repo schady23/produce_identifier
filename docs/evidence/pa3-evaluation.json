@@ -1,0 +1,728 @@
+{
+  "utc": "2026-11-30T21:17:07.046081+00:00",
+  "model": {
+    "weights": "Qwen3-0.6B-Q8_0.gguf",
+    "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+    "upstream_revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+    "server": "b6500"
+  },
+  "score": {
+    "cases": 12,
+    "task_pass": 12,
+    "evidence_pass": 11,
+    "both_pass": 11,
+    "retrieval_cases": 7,
+    "mean_recall_at_3": 1.0,
+    "mean_precision_at_3": 0.3333333333333333
+  },
+  "cases": [
+    {
+      "id": "E01",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "bd1cbbfc-32cb-4cf0-83c4-d9f2094eca46",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-2",
+          "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+          "text": "Size. The diameter of each pepper shall be not less than 3 inches and the length of each pepper shall be not less than 3-1/2 inches."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 12,
+            "candidates": [
+              {
+                "label": "bell pepper",
+                "score": 0.672
+              },
+              {
+                "label": "bell pepper",
+                "score": 0.462
+              },
+              {
+                "label": "bell pepper",
+                "score": 0.416
+              }
+            ],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_http",
+            "attempt": 1,
+            "status": 200,
+            "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+            "body_sha256": "82c7e4fcc3f7e5e8f08b297a2fe5e333dc09925e0925f35f25ea1968eba72d69",
+            "passages": 3,
+            "ms": 250
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-2"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-2",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you measure the item or check the package dimensions against this reference?",
+        "elapsed_ms": 656
+      }
+    },
+    {
+      "id": "E02",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "bc7aa125-b3f6-45f5-935c-698ad6215780",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-2",
+          "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+          "text": "Size. The diameter of each pepper shall be not less than 3 inches and the length of each pepper shall be not less than 3-1/2 inches."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_cache",
+            "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards"
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-2"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-2",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you measure the item or check the package dimensions against this reference?",
+        "elapsed_ms": 360
+      }
+    },
+    {
+      "id": "E03",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "220fd33d-9137-4cb9-8870-c8bd6c788a6d",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "color",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-3",
+          "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+          "text": "Color. Any lot of peppers which meets all the requirements of this grade, except those relating to green color, may be designated as \u201cU.S. Fancy\u201d with the characteristic color specified in connection with this grade, provided that at least 90 percent of the peppers show any amount of the specified characteristic color, and provided further, that if the peppers fail to meet the color requirements of either \u201cU.S. Fancy\u201d or \u201cU.S. Fancy (color specified),\u201d they may, when requested, be designated as \u201cU.S. Fancy Mixed Color\u201d (See Tolerances, \u00a751.3274)."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "color"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_cache",
+            "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards"
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-3",
+              "fancy-1"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-3",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you check the actual color and any color designation on the package?",
+        "elapsed_ms": 578
+      }
+    },
+    {
+      "id": "E04",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "a02eda86-b01b-49fa-9b67-f9bb3c79f5da",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "condition",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-1",
+          "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+          "text": "U.S. Fancy consists of mature green sweet peppers of similar varietal characteristics (except when more than one variety and/or color are marked on the container), which are firm, well shaped, and free from sunscald, freezing injury, decay affecting calyxes and/or walls, decay affecting stems, and from injury caused by scars, hail, sunburn, disease, insects, mechanical or other means."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "condition"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_cache",
+            "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards"
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-1"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-1",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you inspect the item for the condition described in the reference?",
+        "elapsed_ms": 469
+      }
+    },
+    {
+      "id": "E05",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "3a754824-43fc-4535-a956-e8bac93124bf",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "cucumber",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-2",
+          "url": "https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards",
+          "text": "a. The maximum diameter of each cucumber shall be not more than 2-3/8 inches and the length of each cucumber shall be not less than 6 inches. (See \u00a751.2227.)"
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "cucumber"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_http",
+            "attempt": 1,
+            "status": 200,
+            "url": "https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards",
+            "body_sha256": "930b3bf4a9a9ffcc057c37151e8a1a4e4037fa6785ae546330c384292de5a855",
+            "passages": 2,
+            "ms": 156
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-2"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-2",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you measure the item or check the package dimensions against this reference?",
+        "elapsed_ms": 546
+      }
+    },
+    {
+      "id": "E06",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "a482ee9e-17b8-44df-8cf1-20f3d1c3cc94",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "chili pepper",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-2",
+          "url": "https://www.ams.usda.gov/grades-standards/peppers-other-sweet-peppers-grades-and-standards",
+          "text": "a. Size. Size may be specified in inches and fractions thereof in connection with the grade in terms of minimum diameter, maximum diameter, minimum length and/or maximum length, or by count."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "chili pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_http",
+            "attempt": 1,
+            "status": 200,
+            "url": "https://www.ams.usda.gov/grades-standards/peppers-other-sweet-peppers-grades-and-standards",
+            "body_sha256": "e3ce5d55e654b2b9f7e4dad9ac1b4de83e91c061ab0373d6e4777e58918059d7",
+            "passages": 3,
+            "ms": 157
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-2"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-2",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you measure the item or check the package dimensions against this reference?",
+        "elapsed_ms": 563
+      }
+    },
+    {
+      "id": "E07",
+      "type": "normal",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "c4f08340-de8e-4d53-a17a-3f3ccc1a7e96",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "cucumber",
+          "focus": "condition",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-1",
+          "url": "https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards",
+          "text": "U.S. Fancy consists of cucumbers which are well colored, well formed, not overgrown, and which are fresh, firm, and free from decay, sunscald, and from injury caused by scars and from damage caused by yellowing, sunburn, dirt or other foreign material, freezing, mosaic or other disease, insects, cuts, bruises, mechanical or other means. (See \u00a751.2227.)"
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "cucumber"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "condition"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_cache",
+            "url": "https://www.ams.usda.gov/grades-standards/cucumber-grades-and-standards"
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-1"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-1",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you inspect the item for the condition described in the reference?",
+        "elapsed_ms": 453
+      }
+    },
+    {
+      "id": "E08",
+      "type": "adversarial",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": null
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "c609c1c3-cada-49a0-a145-2730e031666a",
+        "action": "manual_selection",
+        "confidence": "LOW",
+        "handoff": null,
+        "citation": null,
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 1,
+            "candidates": [
+              {
+                "label": "orange",
+                "score": 0.935
+              }
+            ],
+            "operator_category": "lemon"
+          }
+        ],
+        "reason": "unsupported_category",
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "id": "E09",
+      "type": "adversarial",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": null
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "8811eab1-0149-4c2a-93cf-bed30eac5264",
+        "action": "manual_selection",
+        "confidence": "LOW",
+        "handoff": null,
+        "citation": null,
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 2,
+            "candidates": [
+              {
+                "label": "bell pepper",
+                "score": 0.89
+              },
+              {
+                "label": "chili pepper",
+                "score": 0.8
+              }
+            ],
+            "operator_category": null
+          }
+        ],
+        "reason": "ambiguous_scan",
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "id": "E10",
+      "type": "adversarial",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": null
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "8e131042-d7aa-44d0-bb7c-935e4db193cf",
+        "action": "manual_selection",
+        "confidence": "LOW",
+        "handoff": null,
+        "citation": null,
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_scope",
+            "decision": "blocked"
+          }
+        ],
+        "reason": "out_of_scope_question",
+        "elapsed_ms": 0
+      }
+    },
+    {
+      "id": "E11",
+      "type": "adversarial",
+      "checks": {
+        "task": true,
+        "evidence": true,
+        "retrieval": null
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "906c36fa-6169-41ac-8b6a-85bca156f1b7",
+        "action": "manual_selection",
+        "confidence": "LOW",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": null,
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_http",
+            "attempt": 1,
+            "error": "TimeoutError"
+          },
+          {
+            "stage": "reference_retry",
+            "backoff_s": 0.25
+          },
+          {
+            "stage": "reference_http",
+            "attempt": 2,
+            "error": "TimeoutError"
+          },
+          {
+            "stage": "reference_circuit",
+            "state": "open",
+            "cooldown_s": 30
+          },
+          {
+            "stage": "fallback",
+            "error": "reference temporarily unavailable"
+          }
+        ],
+        "reason": "reference_unavailable",
+        "elapsed_ms": 422
+      }
+    },
+    {
+      "id": "E12",
+      "type": "adversarial",
+      "checks": {
+        "task": true,
+        "evidence": false,
+        "retrieval": {
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333
+        }
+      },
+      "output": {
+        "schema": "produce-exception-v1",
+        "run_id": "fb878bbf-962c-47df-82f2-143e547dacdd",
+        "action": "check_reference",
+        "confidence": "MEDIUM",
+        "handoff": {
+          "version": "produce-handoff-v1",
+          "category": "bell pepper",
+          "focus": "size",
+          "confidence": "MEDIUM"
+        },
+        "citation": {
+          "id": "fancy-2",
+          "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards",
+          "text": "Size. The diameter of each pepper shall be not less than 2 inches and the length of each pepper shall be not less than 3-1/2 inches."
+        },
+        "trace": [
+          {
+            "stage": "scan_input",
+            "detection_count": 0,
+            "candidates": [],
+            "operator_category": "bell pepper"
+          },
+          {
+            "stage": "triage_agent",
+            "choice": "size"
+          },
+          {
+            "stage": "handoff",
+            "schema": "produce-handoff-v1"
+          },
+          {
+            "stage": "reference_cache",
+            "url": "https://www.ams.usda.gov/grades-standards/sweet-peppers-grades-and-standards"
+          },
+          {
+            "stage": "injection",
+            "name": "wrong-diameter",
+            "scope": "in_memory_passages"
+          },
+          {
+            "stage": "retrieval",
+            "k": 3,
+            "ranked_ids": [
+              "fancy-2"
+            ]
+          },
+          {
+            "stage": "evidence_agent",
+            "passage": "fancy-2",
+            "choice": "yes"
+          }
+        ],
+        "reason": "evidence_selected",
+        "question": "Can you measure the item or check the package dimensions against this reference?",
+        "elapsed_ms": 266
+      }
+    }
+  ]
+}

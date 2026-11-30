@@ -1,0 +1,758 @@
+{
+  "dataset": "Grocery Store Dataset",
+  "revision": "fc80ba90f803d79d0383df52c5a4ac5de99ff6fc",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset",
+  "license": "MIT; see samples/LICENSE",
+  "selection": "First two sorted test images and one iconic image for each of 35 mapped produce categories, plus two milk carton negatives. Fixed before final bundle comparison. No model training or threshold tuning on these inputs.",
+  "cases": [
+    {
+      "file": "store_apple_1.jpg",
+      "expected_label": "apple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Apple/Granny-Smith/Granny-Smith_001.jpg",
+      "sha256": "7b027b6c9c5c168f0c0be30cfbb888a5b191031df74fbc1080d8110f6e163e18",
+      "group": "store"
+    },
+    {
+      "file": "store_apple_2.jpg",
+      "expected_label": "apple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Apple/Granny-Smith/Granny-Smith_002.jpg",
+      "sha256": "e61fd0ef03af6fb03d3fbda886fe8570e206af50586216da77507e434f690b96",
+      "group": "store"
+    },
+    {
+      "file": "store_avocado_1.jpg",
+      "expected_label": "avocado",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Avocado/Avocado_001.jpg",
+      "sha256": "03901190f6b2975927a27e881f0b63fda7ebcd93273a6920909bd10126911f81",
+      "group": "store"
+    },
+    {
+      "file": "store_avocado_2.jpg",
+      "expected_label": "avocado",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Avocado/Avocado_002.jpg",
+      "sha256": "8125f723f0f840a8f19421e56667565c7fa1d80705be88491d00cfba3ce0be6f",
+      "group": "store"
+    },
+    {
+      "file": "store_banana_1.jpg",
+      "expected_label": "banana",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Banana/Banana_001.jpg",
+      "sha256": "cb0797fc663e7515c081690f5a6fe92af62dabc8eb4ca4e1c64ddf66b31f1f98",
+      "group": "store"
+    },
+    {
+      "file": "store_banana_2.jpg",
+      "expected_label": "banana",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Banana/Banana_002.jpg",
+      "sha256": "098e1e340729550f1f4a2bdb3d1fcb95c14e81c973c93192279a5c0a8192e29a",
+      "group": "store"
+    },
+    {
+      "file": "store_kiwi_fruit_1.jpg",
+      "expected_label": "kiwi fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Kiwi/Kiwi_001.jpg",
+      "sha256": "43435cad0e66719b493c2447d8595b067cb90135dee7e7ac1bd806f96f215717",
+      "group": "store"
+    },
+    {
+      "file": "store_kiwi_fruit_2.jpg",
+      "expected_label": "kiwi fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Kiwi/Kiwi_002.jpg",
+      "sha256": "6825deba38b5a99591139a6c3b8ad5058092209c54a8cc429fee71da4693e77a",
+      "group": "store"
+    },
+    {
+      "file": "store_lemon_1.jpg",
+      "expected_label": "lemon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Lemon/Lemon_001.jpg",
+      "sha256": "e64bf233ac900b7061484824c19bd4983af729c83d9fca56a52fe9a129b603ad",
+      "group": "store"
+    },
+    {
+      "file": "store_lemon_2.jpg",
+      "expected_label": "lemon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Lemon/Lemon_002.jpg",
+      "sha256": "868a645fadc1ac4570abc1d9a0d1b5b7d95bf34cf2e777a41ede13f5ea42a2b6",
+      "group": "store"
+    },
+    {
+      "file": "store_lime_1.jpg",
+      "expected_label": "lime",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Lime/Lime_001.jpg",
+      "sha256": "0cc034befe07592751806c5440b55f0ac38a4f468c85d522c37e18cae50bd3ae",
+      "group": "store"
+    },
+    {
+      "file": "store_lime_2.jpg",
+      "expected_label": "lime",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Lime/Lime_002.jpg",
+      "sha256": "670704bf44e31550450a60c894fe114982ab604b3aba3d9e779c961d41dbcf1e",
+      "group": "store"
+    },
+    {
+      "file": "store_mango_1.jpg",
+      "expected_label": "mango",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Mango/Mango_001.jpg",
+      "sha256": "6cef70d50438c3bb0c07f9b37ad0b7db0ac840c79b7b65e806452b173191067f",
+      "group": "store"
+    },
+    {
+      "file": "store_mango_2.jpg",
+      "expected_label": "mango",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Mango/Mango_002.jpg",
+      "sha256": "2c036c0fa2777729ed293dc29aa2e1b5e73ed926cd45d1b4e837ce3b5582dcc5",
+      "group": "store"
+    },
+    {
+      "file": "store_cantaloupe_1.jpg",
+      "expected_label": "cantaloupe",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Melon/Cantaloupe/Cantaloupe_001.jpg",
+      "sha256": "9db3f91ee5544bde4b3cb733b8d8174a176e139258960828946de42bda334188",
+      "group": "store"
+    },
+    {
+      "file": "store_cantaloupe_2.jpg",
+      "expected_label": "cantaloupe",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Melon/Cantaloupe/Cantaloupe_002.jpg",
+      "sha256": "ad1410dfc3b6aafb1ebf53a4de759b7d7ec65cb3a0ab2d8f651d3d15b8d04a18",
+      "group": "store"
+    },
+    {
+      "file": "store_watermelon_1.jpg",
+      "expected_label": "watermelon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Melon/Watermelon/Watermelon_001.jpg",
+      "sha256": "f5e3649ee57c0fb92ef4613a87dcad3a10faa96fff70ce02da74853f57509271",
+      "group": "store"
+    },
+    {
+      "file": "store_watermelon_2.jpg",
+      "expected_label": "watermelon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Melon/Watermelon/Watermelon_002.jpg",
+      "sha256": "f1a00736e29e12fe69a1ea8ca0f2d84d5426fec41c78ed536b57c3ba8e1a7490",
+      "group": "store"
+    },
+    {
+      "file": "store_nectarine_1.jpg",
+      "expected_label": "nectarine",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Nectarine/Nectarine_001.jpg",
+      "sha256": "1dc0d4d0169743fd70dc7f3255f3991b39fdb4218c7abd099bb1ace545f6e92e",
+      "group": "store"
+    },
+    {
+      "file": "store_nectarine_2.jpg",
+      "expected_label": "nectarine",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Nectarine/Nectarine_002.jpg",
+      "sha256": "d2b68b7c984e532c923c94c13b0bfac76e1cd4099ea939d109eaba5d1dca22ac",
+      "group": "store"
+    },
+    {
+      "file": "store_orange_1.jpg",
+      "expected_label": "orange",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Orange/Orange_001.jpg",
+      "sha256": "c6848d155f2d56954da24442417326689b1d405fd291784244ac5521edb6ad85",
+      "group": "store"
+    },
+    {
+      "file": "store_orange_2.jpg",
+      "expected_label": "orange",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Orange/Orange_002.jpg",
+      "sha256": "dd72e891e011c789b1df16e52f67ed4cbd421f7ef3b2caee6c913c096eb44537",
+      "group": "store"
+    },
+    {
+      "file": "store_papaya_1.jpg",
+      "expected_label": "papaya",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Papaya/Papaya_001.jpg",
+      "sha256": "6901d607d2b5aced7fb247fbdb1bdf52226b91a71928bafebe1bb9241dc74e34",
+      "group": "store"
+    },
+    {
+      "file": "store_papaya_2.jpg",
+      "expected_label": "papaya",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Papaya/Papaya_002.jpg",
+      "sha256": "13054a4648ae14138121f8546afe17e21530884bf7d9d3f960beaf491471cbb2",
+      "group": "store"
+    },
+    {
+      "file": "store_passion_fruit_1.jpg",
+      "expected_label": "passion fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Passion-Fruit/Passion-Fruit_001.jpg",
+      "sha256": "838a54fcae4be3e1c5ab3231486f75dc830e2e20c39f79c2fd0b3566addd2605",
+      "group": "store"
+    },
+    {
+      "file": "store_passion_fruit_2.jpg",
+      "expected_label": "passion fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Passion-Fruit/Passion-Fruit_002.jpg",
+      "sha256": "2f09619abcdf47d9eeeae574485425217bbf9dd54bc00a841f62613c6dee3113",
+      "group": "store"
+    },
+    {
+      "file": "store_peach_1.jpg",
+      "expected_label": "peach",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Peach/Peach_001.jpg",
+      "sha256": "08aee8254b8c7e3d2bcabd64039dd95642c0ec45b656e0e3d14f59d64cf8343c",
+      "group": "store"
+    },
+    {
+      "file": "store_peach_2.jpg",
+      "expected_label": "peach",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Peach/Peach_002.jpg",
+      "sha256": "be3a8783854479cefc0dd7edbf49e96b38779407b9919fb0b08a55e1dd6ea9a8",
+      "group": "store"
+    },
+    {
+      "file": "store_pear_1.jpg",
+      "expected_label": "pear",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pear/Anjou/Anjou_001.jpg",
+      "sha256": "de261cde5fe72d2c8ccaad6e91c6c043871a3c149da00c84ac73ddac2ddf17fd",
+      "group": "store"
+    },
+    {
+      "file": "store_pear_2.jpg",
+      "expected_label": "pear",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pear/Anjou/Anjou_002.jpg",
+      "sha256": "32017f7dcf3b0a5afd71a32d085cad789372cbb9da0ef0dabac91ccfeade4d2b",
+      "group": "store"
+    },
+    {
+      "file": "store_pineapple_1.jpg",
+      "expected_label": "pineapple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pineapple/Pineapple_001.jpg",
+      "sha256": "9f9087f432690accd1a938fd495bbc119751b96f0a45b9c0c4d5b94539ab42e7",
+      "group": "store"
+    },
+    {
+      "file": "store_pineapple_2.jpg",
+      "expected_label": "pineapple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pineapple/Pineapple_002.jpg",
+      "sha256": "236e5fc65e2ddaf5d430b93afaf628a02d3c5050705276aa97ca29ad3d410843",
+      "group": "store"
+    },
+    {
+      "file": "store_plum_1.jpg",
+      "expected_label": "plum",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Plum/Plum_001.jpg",
+      "sha256": "8fdc312430313260b7bc708dd476592928fb5541b43b403a7af201d4be3a1f83",
+      "group": "store"
+    },
+    {
+      "file": "store_plum_2.jpg",
+      "expected_label": "plum",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Plum/Plum_002.jpg",
+      "sha256": "e27ae25b3e05a41d9321b6425eb8dfb23678f620a73ed8e077e13776a0524761",
+      "group": "store"
+    },
+    {
+      "file": "store_pomegranate_1.jpg",
+      "expected_label": "pomegranate",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pomegranate/Pomegranate_001.jpg",
+      "sha256": "48f97a12449c24f258253dea811cf5acf5171c5350ae6cd620b9b24dfd557e37",
+      "group": "store"
+    },
+    {
+      "file": "store_pomegranate_2.jpg",
+      "expected_label": "pomegranate",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Pomegranate/Pomegranate_002.jpg",
+      "sha256": "571159fbe8df2a5b7860fce021040868799b9265dbaa2b70d859386b25264f86",
+      "group": "store"
+    },
+    {
+      "file": "store_grapefruit_1.jpg",
+      "expected_label": "grapefruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Red-Grapefruit/Red-Grapefruit_001.jpg",
+      "sha256": "2b93ab545238360b3d96e0336280fe0dc7d15950f417b497ab2460d7174e5987",
+      "group": "store"
+    },
+    {
+      "file": "store_grapefruit_2.jpg",
+      "expected_label": "grapefruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Fruit/Red-Grapefruit/Red-Grapefruit_002.jpg",
+      "sha256": "ee0fbdba22586a041a536a99090e76a18fee83198b46901ab4be761d1204ce31",
+      "group": "store"
+    },
+    {
+      "file": "store_asparagus_1.jpg",
+      "expected_label": "asparagus",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Asparagus/Asparagus_001.jpg",
+      "sha256": "f4b67fbeeb077b475e23645b69429422ff47ec52d1cfb212d8f312d5c141247d",
+      "group": "store"
+    },
+    {
+      "file": "store_asparagus_2.jpg",
+      "expected_label": "asparagus",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Asparagus/Asparagus_002.jpg",
+      "sha256": "4d8baabed9cf52b90924680c626c7205b6f4bec0fb923d57ea5e50d1033443eb",
+      "group": "store"
+    },
+    {
+      "file": "store_eggplant_1.jpg",
+      "expected_label": "eggplant",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Aubergine/Aubergine_001.jpg",
+      "sha256": "073ae82e3ae1a58ffaf1372df021a162fa99a68145683bef1b5c5d87d318a644",
+      "group": "store"
+    },
+    {
+      "file": "store_eggplant_2.jpg",
+      "expected_label": "eggplant",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Aubergine/Aubergine_002.jpg",
+      "sha256": "49237c70960a42a256e5aee6381fac1fa21723dece22749684256cffe8c1f626",
+      "group": "store"
+    },
+    {
+      "file": "store_cabbage_1.jpg",
+      "expected_label": "cabbage",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Cabbage/Cabbage_001.jpg",
+      "sha256": "a2be847316440ed8c4431a256201635f800f154d475908f40d444ea292c32896",
+      "group": "store"
+    },
+    {
+      "file": "store_cabbage_2.jpg",
+      "expected_label": "cabbage",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Cabbage/Cabbage_002.jpg",
+      "sha256": "129ebc454d199f7d3c93580f2d0d57a4d2ceba6051a826a634379b20a57bcfe9",
+      "group": "store"
+    },
+    {
+      "file": "store_carrot_1.jpg",
+      "expected_label": "carrot",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Carrots/Carrots_001.jpg",
+      "sha256": "df01a557721fc0a3ec6fff201d99863a650d57f68258c67e9afabecd23297d0c",
+      "group": "store"
+    },
+    {
+      "file": "store_carrot_2.jpg",
+      "expected_label": "carrot",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Carrots/Carrots_002.jpg",
+      "sha256": "17f1844e66db3e55ca294b044d52cc06f2d0c4d0c0b3b353a5c5719b0233ab37",
+      "group": "store"
+    },
+    {
+      "file": "store_cucumber_1.jpg",
+      "expected_label": "cucumber",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Cucumber/Cucumber_001.jpg",
+      "sha256": "f34fd126440c729ce744be3fa4ab1b6176c4b39b3c594b9d7e3bb4c15f866efb",
+      "group": "store"
+    },
+    {
+      "file": "store_cucumber_2.jpg",
+      "expected_label": "cucumber",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Cucumber/Cucumber_002.jpg",
+      "sha256": "352b18f68212023ec7dd531df347de0af573ffbbe2967bb8a30491b4e5e8656c",
+      "group": "store"
+    },
+    {
+      "file": "store_garlic_1.jpg",
+      "expected_label": "garlic",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Garlic/Garlic_001.jpg",
+      "sha256": "e668f06b4cf623cbb4de870a8de715ad15b766459613dd8a6a80385925949aef",
+      "group": "store"
+    },
+    {
+      "file": "store_garlic_2.jpg",
+      "expected_label": "garlic",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Garlic/Garlic_002.jpg",
+      "sha256": "ae1b224d691064b3cf202e7842c502efd8b9e4eeefeeac663b00b1db4ee24bac",
+      "group": "store"
+    },
+    {
+      "file": "store_ginger_1.jpg",
+      "expected_label": "ginger",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Ginger/Ginger_001.jpg",
+      "sha256": "97106f627ea5a547c55a04690d4afe7b54cbeb103550794818d83f64f5629148",
+      "group": "store"
+    },
+    {
+      "file": "store_ginger_2.jpg",
+      "expected_label": "ginger",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Ginger/Ginger_002.jpg",
+      "sha256": "0ac4b96c7c0a1c411ac265d798a53205e326920b8d8448306d548ff9a208195b",
+      "group": "store"
+    },
+    {
+      "file": "store_leek_1.jpg",
+      "expected_label": "leek",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Leek/Leek_001.jpg",
+      "sha256": "645ebef54584f61f01acde7837b2531f9648720f944fa8c88c35737d3bea2b5d",
+      "group": "store"
+    },
+    {
+      "file": "store_leek_2.jpg",
+      "expected_label": "leek",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Leek/Leek_002.jpg",
+      "sha256": "5e2ed0e871e030bfbfa09fefa6da1ba2409302a2fd18502afef2ef411e9da964",
+      "group": "store"
+    },
+    {
+      "file": "store_mushroom_1.jpg",
+      "expected_label": "mushroom",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Mushroom/Brown-Cap-Mushroom/Brown-Cap-Mushroom_001.jpg",
+      "sha256": "e21c353b2d778c2683bcb8c03beae77e67fc38517b8615f3186ea4b59f7e2a83",
+      "group": "store"
+    },
+    {
+      "file": "store_mushroom_2.jpg",
+      "expected_label": "mushroom",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Mushroom/Brown-Cap-Mushroom/Brown-Cap-Mushroom_002.jpg",
+      "sha256": "3e8625e53e21f22fe0ffc4fd506319ffa8eb94b3976c9109800b8df6dabdc0e9",
+      "group": "store"
+    },
+    {
+      "file": "store_onion_1.jpg",
+      "expected_label": "onion",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Onion/Yellow-Onion/Yellow-Onion_001.jpg",
+      "sha256": "1173ddcd0659ffcb447853048ae91ea8eeb52d574aa1be594ec6ab42c95cccf1",
+      "group": "store"
+    },
+    {
+      "file": "store_onion_2.jpg",
+      "expected_label": "onion",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Onion/Yellow-Onion/Yellow-Onion_002.jpg",
+      "sha256": "ddf899fa841c0d7c89736dae41be8b7537620cd1fcb384600f63cdbd22066497",
+      "group": "store"
+    },
+    {
+      "file": "store_bell_pepper_1.jpg",
+      "expected_label": "bell pepper",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Pepper/Green-Bell-Pepper/Green-Bell-Pepper_001.jpg",
+      "sha256": "4702f6968e059c7d2d921f2d565032a0bf64f8073f6f6f06ee92b2fcb2e58e3f",
+      "group": "store"
+    },
+    {
+      "file": "store_bell_pepper_2.jpg",
+      "expected_label": "bell pepper",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Pepper/Green-Bell-Pepper/Green-Bell-Pepper_002.jpg",
+      "sha256": "ae4ebd4fcbf4810fa2d956ee90806a7934a43ae813388c6e9f19d97d1767e153",
+      "group": "store"
+    },
+    {
+      "file": "store_potato_1.jpg",
+      "expected_label": "potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Potato/Floury-Potato/Floury-Potato_001.jpg",
+      "sha256": "d3929d10d5612c4e8b7b5f087dd2775537be611b25cd0159514772006acc81bc",
+      "group": "store"
+    },
+    {
+      "file": "store_potato_2.jpg",
+      "expected_label": "potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Potato/Floury-Potato/Floury-Potato_002.jpg",
+      "sha256": "af36eca6cef30de4a9120246c63ae62f66a83eec50403fd77d1f203bf7e0da42",
+      "group": "store"
+    },
+    {
+      "file": "store_sweet_potato_1.jpg",
+      "expected_label": "sweet potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Potato/Sweet-Potato/Sweet-Potato_001.jpg",
+      "sha256": "f780e774fdcb0872b1ea368f4707c776a59287d1e22793e10bdf39c1ea0cd8d0",
+      "group": "store"
+    },
+    {
+      "file": "store_sweet_potato_2.jpg",
+      "expected_label": "sweet potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Potato/Sweet-Potato/Sweet-Potato_002.jpg",
+      "sha256": "083893890c1e81f8bcc49ff4f91ea9d8875071bfb6d731995f2f76ef7d14b3ff",
+      "group": "store"
+    },
+    {
+      "file": "store_beet_1.jpg",
+      "expected_label": "beet",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Red-Beet/Red-Beet_001.jpg",
+      "sha256": "01adfc434160f611e6e50b0373c787a3cb21c8927849594dd35cf5e1da6fa845",
+      "group": "store"
+    },
+    {
+      "file": "store_beet_2.jpg",
+      "expected_label": "beet",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Red-Beet/Red-Beet_002.jpg",
+      "sha256": "98cb6f5b83ba9e7262a7b128ac40551e8b4ba45b26205a6c806d91f300338d77",
+      "group": "store"
+    },
+    {
+      "file": "store_tomato_1.jpg",
+      "expected_label": "tomato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Tomato/Regular-Tomato/Regular-Tomato_001.jpg",
+      "sha256": "e7f38dcd6afe4fb881d3bd96f28b3d88392d7b583e1954831c5a5b65a0027a7a",
+      "group": "store"
+    },
+    {
+      "file": "store_tomato_2.jpg",
+      "expected_label": "tomato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Tomato/Regular-Tomato/Regular-Tomato_002.jpg",
+      "sha256": "662a41185c88810d5b3c3a959b04e3636de6eda5d0b0f903e2df07965be66849",
+      "group": "store"
+    },
+    {
+      "file": "store_zucchini_1.jpg",
+      "expected_label": "zucchini",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Zucchini/Zucchini_001.jpg",
+      "sha256": "584a31ec2977b301d83b65748d9e816904992106274404292bd4bcd439540581",
+      "group": "store"
+    },
+    {
+      "file": "store_zucchini_2.jpg",
+      "expected_label": "zucchini",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Vegetables/Zucchini/Zucchini_002.jpg",
+      "sha256": "c005b0ccbcd7c0f750b989d6ae595f2f0fb99a704f3151ef191c9d63fb0aa214",
+      "group": "store"
+    },
+    {
+      "file": "store_milk_carton_1.jpg",
+      "expected_label": null,
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_001.jpg",
+      "sha256": "4387af3ddb2a3ee4f7352fdbca190fb85b207bc6fc88eb92213ffb37a8922745",
+      "group": "store"
+    },
+    {
+      "file": "store_milk_carton_2.jpg",
+      "expected_label": null,
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/test/Packages/Milk/Arla-Standard-Milk/Arla-Standard-Milk_002.jpg",
+      "sha256": "599d719f29a2af0e3bed223bc7fc9233b14b1fde996332704f9e8a59322de924",
+      "group": "store"
+    },
+    {
+      "file": "closeup_apple.jpg",
+      "expected_label": "apple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Apple/Granny-Smith/Granny-Smith_Iconic.jpg",
+      "sha256": "a283ecb5e81c37f61d9ac7f0aca9d5ec5e3b358f51ba8119eec7bdc2fd112295",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_avocado.jpg",
+      "expected_label": "avocado",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Avocado/Avocado_Iconic.jpg",
+      "sha256": "697b1e34499569482cb2a4ea70020f392d762bad355582ada9cca794686a39fe",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_banana.jpg",
+      "expected_label": "banana",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Banana/Banana_Iconic.jpg",
+      "sha256": "5648ef3875dbb4d51a5a764752add7d82af37e7c13330a853ed5958594f52c0e",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_kiwi_fruit.jpg",
+      "expected_label": "kiwi fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Kiwi/Kiwi_Iconic.jpg",
+      "sha256": "cea87a79ef999f644bf907f00ab394b0c5463b65fcfaa880491563300a0d474d",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_lemon.jpg",
+      "expected_label": "lemon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Lemon/Lemon_Iconic.jpg",
+      "sha256": "7d9329e680a3a8e2f42a196af70f386cf41fddaf737d61719e518d7c21559844",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_lime.jpg",
+      "expected_label": "lime",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Lime/Lime_Iconic.jpg",
+      "sha256": "213b21b198ec4f54ba1b58d82fd3a546831bd921bb67feb04aa0fd895241e0d0",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_mango.jpg",
+      "expected_label": "mango",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Mango/Mango_Iconic.jpg",
+      "sha256": "838c7f40c7fe5f0f118cb4d4461bd822b7c269b0ad9fd20397c1e2a90e1d31be",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_cantaloupe.jpg",
+      "expected_label": "cantaloupe",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Melon/Cantaloupe/Cantaloupe_Iconic.jpg",
+      "sha256": "a4133d5c5e9f08aabb0c90cb1ebce602b93deac994061a29ebc1d423f154cd7b",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_watermelon.jpg",
+      "expected_label": "watermelon",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Melon/Watermelon/Watermelon_Iconic.jpg",
+      "sha256": "68f2a3aa7d27344e77dd4b604c7aa556bf6f746c3b2f556407f7b2ffc2dcbc80",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_nectarine.jpg",
+      "expected_label": "nectarine",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Nectarine/Nectarine_Iconic.jpg",
+      "sha256": "675611fdb70f215fa29bfc54b2f48732e248c2592e3d8c7f2d00f7e94b01c243",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_orange.jpg",
+      "expected_label": "orange",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Orange/Orange_Iconic.jpg",
+      "sha256": "6f6d286587ac49fa37b39ac6ae88ef32fd44b63dd483f0fb28b394b49f08169c",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_papaya.jpg",
+      "expected_label": "papaya",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Papaya/Papaya_Iconic.jpg",
+      "sha256": "f62b040f1ca2e47fd6dde2d7d415c816b25aa10ca4917bc8cc247049ac16bd96",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_passion_fruit.jpg",
+      "expected_label": "passion fruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Passion-Fruit/Passion-Fruit_Iconic.jpg",
+      "sha256": "5207006d44484352958f82e0ed0fadf8690b5537355a9dae34acd5525c112cef",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_peach.jpg",
+      "expected_label": "peach",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Peach/Peach_Iconic.jpg",
+      "sha256": "e04ac35fe5a0d2e27ee9e84ef32135c7bd42120b8ebdf49005ae72d8c0c357e5",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_pear.jpg",
+      "expected_label": "pear",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Pear/Anjou/Anjou_Iconic.jpg",
+      "sha256": "7f0a103f219d0f06f91c84f57ba2cfdacc981203caf3581e9811413feed9d68f",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_pineapple.jpg",
+      "expected_label": "pineapple",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Pineapple/Pineapple_Iconic.jpg",
+      "sha256": "042ccc30d0f84754042a637d6033afec6fdda3926ec30cbd28f3d1cf0da97fe5",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_plum.jpg",
+      "expected_label": "plum",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Plum/Plum_Iconic.jpg",
+      "sha256": "a3e53b6fee24b53ba12c78bdf04d9b1fe23d6d9d15cec14ae6814dc167e47628",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_pomegranate.jpg",
+      "expected_label": "pomegranate",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Pomegranate/Pomegranate_Iconic.jpg",
+      "sha256": "9ec9c4dbaf7c31277d15a20e3b049e68cff1542db82b1edd4b4cc7ee27f19e9b",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_grapefruit.jpg",
+      "expected_label": "grapefruit",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Fruit/Red-Grapefruit/Red-Grapefruit_Iconic.jpg",
+      "sha256": "0c42ed20f428f41adfdef129408a5b079b4a0ec672a3d3613d125a5a4c77b2a5",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_asparagus.jpg",
+      "expected_label": "asparagus",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Asparagus/Asparagus_Iconic.jpg",
+      "sha256": "0c7a19d6e393bdebe4e7909566847e2288f0a6a20c43c15c4f5327f8607b8104",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_eggplant.jpg",
+      "expected_label": "eggplant",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Aubergine/Aubergine_Iconic.jpg",
+      "sha256": "269e6759a33c90055100d0d462ae5b316a616fdbe7ad79cca2d24016684d0a4b",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_cabbage.jpg",
+      "expected_label": "cabbage",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Cabbage/Cabbage_Iconic.jpg",
+      "sha256": "dcf7c2ba6c5494a264246072c33c211c2a269b4def655d34bf3ac4399d9a2592",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_carrot.jpg",
+      "expected_label": "carrot",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Carrots/Carrots_Iconic.jpg",
+      "sha256": "4aa21ea5b94ff868cb27076a012cb980bc601a6265f53df680c4514134865b76",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_cucumber.jpg",
+      "expected_label": "cucumber",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Cucumber/Cucumber_Iconic.jpg",
+      "sha256": "b94f636306ba9f5c43e1c62671752da01de9a39e649494553b089e61ca530c8d",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_garlic.jpg",
+      "expected_label": "garlic",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Garlic/Garlic_Iconic.jpg",
+      "sha256": "acf994e05f87746fbf29010473cfc0df2f2203e0760c410e70b7da391f1bae33",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_ginger.jpg",
+      "expected_label": "ginger",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Ginger/Ginger_Iconic.jpg",
+      "sha256": "34d6949067693763693560ff3608edf4b97fc1e229d62c6200eaab987cd7df5d",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_leek.jpg",
+      "expected_label": "leek",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Leek/Leek_Iconic.jpg",
+      "sha256": "e63ad9f5afd72043239118e0b407fc6cdea98753d2bf9d2416e235f798c1cdeb",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_mushroom.jpg",
+      "expected_label": "mushroom",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Mushroom/Brown-Cap-Mushroom/Brown-Cap-Mushroom_Iconic.jpg",
+      "sha256": "9d8e77ce4ac55e923f760ea1205edef50ea557ef3b20c4a0270b297b187de66b",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_onion.jpg",
+      "expected_label": "onion",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Onion/Yellow-Onion/Yellow-Onion_Iconic.jpg",
+      "sha256": "a0ffef3e8030b46a1ffa2ccdb7bdf41318fef25e759dd8c4cd5a3c46223cccdb",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_bell_pepper.jpg",
+      "expected_label": "bell pepper",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Pepper/Green-Bell-Pepper/Green-Bell-Pepper_Iconic.jpg",
+      "sha256": "33556727e75d9c08333a79a957510e669d1b2e521d570f130674dd38d14f313d",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_potato.jpg",
+      "expected_label": "potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Potato/Floury-Potato/Floury-Potato_Iconic.jpg",
+      "sha256": "c2f58657a383abf3a8b0eb4d4f29ca9612a18b79577135c2a24a56f90dbf19df",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_sweet_potato.jpg",
+      "expected_label": "sweet potato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Potato/Sweet-Potato/Sweet-Potato_Iconic.jpg",
+      "sha256": "4a4275fcb96946af7e068427fa63a0681ed33ff34f3a942796bf5f5de232dddf",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_beet.jpg",
+      "expected_label": "beet",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Red-Beet/Red-Beet_Iconic.jpg",
+      "sha256": "17dd634256bf8a46ae3f627f87431f2c36e057eb9c3c9932d8adfddcad965cf4",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_tomato.jpg",
+      "expected_label": "tomato",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Tomato/Regular-Tomato/Regular-Tomato_Iconic.jpg",
+      "sha256": "340c95ee5aea262eb9bfab90b7136ba219229a349d0047728d8b37b4e8f3fc29",
+      "group": "closeup"
+    },
+    {
+      "file": "closeup_zucchini.jpg",
+      "expected_label": "zucchini",
+      "url": "https://raw.githubusercontent.com/marcusklasson/GroceryStoreDataset/fc80ba90f803d79d0383df52c5a4ac5de99ff6fc/dataset/iconic-images-and-descriptions/Vegetables/Zucchini/Zucchini_Iconic.jpg",
+      "sha256": "24c84219372a0db172f2a5ac49f7ce3a4860719cc92d5b506e893fe6b43defb2",
+      "group": "closeup"
+    }
+  ]
+}

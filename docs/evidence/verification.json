@@ -1,11 +1,11 @@
 {
-  "timestamp_unix_s": 1791921912.0356174,
+  "timestamp_unix_s": 1793996492.3313615,
   "size": 416,
   "checks": {
     "contract_and_policy_tests": {
       "passed": true,
       "details": {
-        "count": 30
+        "count": 38
       }
     },
     "actual_model_pipeline": {
@@ -20,10 +20,10 @@
       "passed": true,
       "details": {
         "count": 12,
-        "p50": 21.17199999975128,
-        "p90": 22.105610000107845,
-        "p95": 22.48098999962167,
-        "p99": 22.8348379991985,
+        "p50": 36.65199999977631,
+        "p90": 40.37312999998903,
+        "p95": 41.47479500002191,
+        "p99": 42.3359190001338,
         "scope": "warmed image-ready pipeline; excludes UI/model startup/camera/human wait"
       }
     },
@@ -68,19 +68,130 @@
     }
   ],
   "model": {
-    "weights": "C:\\Users\\schad\\opencode_projects\\grocery_project\\models\\yolo11n.pt",
-    "label_map_sha256": "cd0d7edd644b6321a71ee15dc2250cf60074717d490ed8f6cb9d84332c219214",
+    "weights": "C:\\Users\\schad\\opencode_projects\\grocery_project\\models\\produce-edge.json",
+    "weights_sha256": "185c8563df713244606d1cb71627b1cb24c9b30c37b13807544c3790c4321252",
+    "label_map_sha256": "7442b0053d0bf357930984f64b09c6fa04cf89fb55cef38c836103cacedca44a",
     "representation_version": "rgb-nchw-01-v1",
     "device": "cpu",
-    "load_ms": 58.94379999881494,
-    "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+    "load_ms": 1335.3010000000722,
+    "produce_labels": [
+      "apple",
+      "banana",
+      "beet",
+      "bell pepper",
+      "bitter melon",
+      "bottle gourd",
+      "broccoli",
+      "cabbage",
+      "carrot",
+      "cauliflower",
+      "cherry",
+      "chili pepper",
+      "coconut",
+      "corn",
+      "cucumber",
+      "eggplant",
+      "ginger",
+      "grape",
+      "kiwi fruit",
+      "mango",
+      "melon",
+      "okra",
+      "onion",
+      "orange",
+      "pea",
+      "peach",
+      "pear",
+      "pineapple",
+      "pomegranate",
+      "potato",
+      "radish",
+      "strawberry",
+      "tomato",
+      "turnip",
+      "watermelon"
+    ],
+    "produce_class_count": 35,
+    "weights_bytes": 11875374,
+    "parameters": 5641753,
+    "checkpoints": [
+      {
+        "weights": "C:\\Users\\schad\\opencode_projects\\grocery_project\\models\\yolov8n-fruit-veg.pt",
+        "label_map_sha256": "01b2031edd7b9f0e51fc834d1e724d6167c3e525aa492b603054d9b493ab2557",
+        "representation_version": "rgb-nchw-01-v1",
+        "device": "cpu",
+        "load_ms": 57.65719999999419,
+        "weights_sha256": "bc65c27a3a814433c8f1ca0ed1c0a1a9531c3137d3ab07ab1934455c18c3b55a",
+        "produce_labels": [
+          "apple",
+          "banana",
+          "beet",
+          "bell pepper",
+          "bitter melon",
+          "bottle gourd",
+          "cabbage",
+          "carrot",
+          "cauliflower",
+          "cherry",
+          "chili pepper",
+          "coconut",
+          "corn",
+          "cucumber",
+          "eggplant",
+          "ginger",
+          "grape",
+          "kiwi fruit",
+          "mango",
+          "melon",
+          "okra",
+          "onion",
+          "orange",
+          "pea",
+          "peach",
+          "pear",
+          "pineapple",
+          "pomegranate",
+          "potato",
+          "radish",
+          "strawberry",
+          "tomato",
+          "turnip",
+          "watermelon"
+        ],
+        "produce_class_count": 34,
+        "parameters": 3017673,
+        "weights_bytes": 6261610
+      },
+      {
+        "weights": "C:\\Users\\schad\\opencode_projects\\grocery_project\\models\\yolo11n.pt",
+        "label_map_sha256": "cd0d7edd644b6321a71ee15dc2250cf60074717d490ed8f6cb9d84332c219214",
+        "representation_version": "rgb-nchw-01-v1",
+        "device": "cpu",
+        "load_ms": 21.36640000026091,
+        "weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+        "produce_labels": [
+          "apple",
+          "banana",
+          "broccoli",
+          "carrot",
+          "orange"
+        ],
+        "produce_class_count": 5,
+        "parameters": 2624080,
+        "weights_bytes": 5613764
+      }
+    ],
+    "merge": {
+      "iou": 0.55,
+      "disagreement_margin": 0.15
+    }
   },
   "latency_ms": {
     "count": 12,
-    "p50": 21.17199999975128,
-    "p90": 22.105610000107845,
-    "p95": 22.48098999962167,
-    "p99": 22.8348379991985,
+    "p50": 36.65199999977631,
+    "p90": 40.37312999998903,
+    "p95": 41.47479500002191,
+    "p99": 42.3359190001338,
     "scope": "warmed image-ready pipeline; excludes UI/model startup/camera/human wait"
   },
   "passed": true
